@@ -1,0 +1,3 @@
+CLIENT_ID = "7aebfb709c3c4cc9a46bd272aeafbe95"
+CLIENT_SECRET = "9da9aa93109847578d386808f9035832"
+REDIRECT_URI = "http://127.0.0.1:8000/spotify/redirect"
